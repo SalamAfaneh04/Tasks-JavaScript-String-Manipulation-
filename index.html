@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String task</title>
+</head>
+<body>
+    <h1>Task 1</h1>
+    <!-- Concatenation
+        Create two variables containing the strings `"Hello"` and `"World"`.
+
+        Write code that combines them into one string with a space between them.--> 
+    <script>
+        let str1 = "Hello ";
+        let str2 = "World";
+        let concat = str1.concat(str2);
+
+        document.writeln(concat);
+    </script>
+
+    <h1>Task 2</h1>
+    <!-- String Length
+    **Task:**
+    Create a variable with the value `"JavaScript"`.
+    Write code to find how many characters are inside the string. -->
+
+    <script>
+        let value = "JavaScript";
+        document.writeln(value.length);
+    </script>
+
+    <h1>Task 3</h1>
+    <!--  Access First Character
+
+    **Task:**
+
+    Given the string `"Programming"`, print only the **first character**. -->
+    <script>
+        let str = "Programming";
+        document.writeln(str.charAt(0));
+    </script>
+
+
+    <h1>Task 4</h1>
+    <!--   Extract Part of a String
+
+    **Task:**
+
+    From the string `"coding is fun"` extract the word `"coding"`. -->
+    <script>
+        let task4 = "coding is fun";
+        document.writeln(task4.match("coding"));
+    </script>
+
+    <h1>Task 5</h1>
+    <!--   Replace Characters
+
+    **Task:**
+
+    Given the string `"cat"`, replace the letter `"a"` with `"e"`. -->
+    <script>
+        let task5 = "cat";
+        document.writeln(task5.replace("a", "e"));
+    </script>
+
+
+    <h1>Task 6</h1>
+    <!--    Convert to Uppercase
+
+    **Task:**
+
+    Convert the string `"javascript"` to uppercase letters. -->
+    <script>
+        let task6 = "javascript";
+        document.writeln(task6.toUpperCase());
+    </script>
+
+    <h1>Task 7</h1>
+    <!--   Split a String
+
+    **Task:**
+
+    Convert the string `"apple,banana,orange"` into an **array of fruits**. -->
+    <script>
+        let task7 = "apple,banana,orange";
+        console.log(task7.split(","));
+        document.writeln("On console");
+    </script>
+
+    <h1>Task 8</h1>
+    <script>
+        let task8 = ["hello", "world"];
+        document.writeln(task8.join(" "));
+    </script>
+
+
+    <h1>Task 9</h1>
+    <script>
+        let task9 = " hello world ";
+        document.writeln(task9.trim());
+    </script>
+
+    <h1>Task 10</h1>
+    <script>
+        let task10 = "hello world";
+        document.writeln(task10.includes("world"));
+    </script>
+
+
+    <h1>Task 11</h1>
+    <script>
+        let task11 = "hello";
+        document.writeln(task11.split("").reverse().join(""));
+    </script>
+
+    <h1>Task 12</h1>
+    <script>
+        let task12 = "elephant";
+        document.writeln(task12.match(/e/g).length);
+    </script>
+
+
+    <h1>Task 13</h1>
+    <script>
+        let task13W = "racecar";
+        let task13F = task13W.split("").reverse().join("");
+        document.writeln(task13F == task13W);
+    </script>
+
+
+    <h1>Task 14</h1>
+    <script>
+        let task14 = "hello world".split(" ");
+        let i = 0;
+        for (const element of task14) {
+            task14[i] = element.charAt(0).toUpperCase() + element.slice(1);
+            i++;
+        }
+        document.writeln(task14.join(" "));
+    </script>
+
+    <h1>Task 15</h1>
+    <script>
+        let task15 = 1234.5678;
+        document.writeln(task15.toFixed(2));
+    </script>
+
+    <h1>Task 16</h1>
+    <script>
+        let task16 = "There are 3 apples and 2 oranges";
+        document.writeln(task16.match(/\d+/g));
+    </script>
+
+    <h1>Task 17</h1>
+    <script>
+        let task17 = "example@email.com";
+        let reg = /[a-z]+@[a-z]+\.[a-z]+/;
+        document.writeln(reg.test(task17));
+    </script>
+
+    <h1>Task 18</h1>
+    <script>
+        let task18 ="This is a bad word";
+        document.writeln(task18.replace("bad","good"));
+    </script>
+
+    <h1>Task 19</h1>
+    <script>
+        let task19 ="aabbc".split("");
+        let new19 =[];
+        for (const element of task19) {
+            if (!new19.includes(element)){
+                new19.push(element)
+            }
+            
+        }
+
+        document.writeln(new19.join(""));
+    </script>
+
+    <h1>Task 20</h1>
+    <script>
+        let task20 ="hello";
+        document.writeln(task20.split("").sort().join(""));
+    </script>
+
+    <h1>Task 21</h1>
+    <script>
+        let task21ONE ="listen".split("");
+        let task21Two = "silent".split("");
+        let check ;
+        
+        for (const element of task21ONE) {
+            if (!task21Two.includes(element)){
+                check = false;
+                break;
+            }
+            check = true;
+        }
+        document.writeln(check);
+    </script>
+
+    <h1>Task 22</h1>
+    <script>
+        let task22 ="The quick brown fox";
+        document.writeln(task22.split(" ").reverse().join(" "));
+    </script>
+
+
+    <h1>Task 23</h1>
+    <script>
+        let task23 ="`Web development is fascinating".split(" ");
+        let logest ="";
+
+        for (const element of task23) {
+            if (logest.length < element.length){
+                logest= element;
+            }
+        }
+        document.writeln(logest);
+    </script>
+
+    <h1>Task 24</h1>
+    <script>
+        let task24 ="A man, a plan, a canal, Panama!".toLowerCase().replace(/[^a-z]/g, "").split("");
+        document.writeln(task24 == task24.reverse());
+    </script>
+
+
+    <h1>Task 25</h1>
+    <script>
+        let task25 = "mississiaaaaaqqqqqppi".split("");
+        let map25 = new Map();
+
+        for (const char of task25) {
+            const count = map25.get(char) || 0;
+            map25.set(char, count + 1);
+        }
+        console.log(map25);
+        document.writeln("in console the result")
+    </script>
+
+    <h1>Task 26</h1>
+    <script>
+        let task26 ="Hello World";
+        task26= task26.replaceAll("a","1");
+        task26= task26.replaceAll("e","2");
+        task26= task26.replaceAll("i","3");
+        task26= task26.replaceAll("o","4");
+        task26= task26.replaceAll("u","5");
+        document.writeln(task26);
+    </script>
+
+    
+
+    <h1>Task 27</h1>
+    <script>
+        let task27 ="JavaScript is fun";
+        document.writeln(task27.startsWith("Java"));
+    </script>
+
+    <h1>Task 28</h1>
+    <script>
+        let task28 ="image.png";
+        document.writeln(task28.endsWith("png"));
+    </script>
+
+    <h1>Task 29</h1>
+    <script>
+        let task29 ="ha";
+        document.writeln(task29.repeat(3));
+    </script>
+    
+    
+    <h1>Task 30</h1>
+    <script>
+        let task30 ="Hello World";
+        document.writeln(task30.indexOf("o"));
+    </script>
+</body>
+
+</body>
+</html>
