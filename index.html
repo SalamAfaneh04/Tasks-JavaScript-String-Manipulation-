@@ -132,12 +132,10 @@
     <h1>Task 14</h1>
     <script>
         let task14 = "hello world".split(" ");
-        let i = 0;
-        for (const element of task14) {
-            task14[i] = element.charAt(0).toUpperCase() + element.slice(1);
-            i++;
-        }
-        document.writeln(task14.join(" "));
+        let newTask14 = task14.map((char14)=> {
+            return char14.charAt(0).toUpperCase() + char14.slice(1);
+        })
+        document.writeln(newTask14.join(" "));
     </script>
 
     <h1>Task 15</h1>
@@ -168,15 +166,7 @@
     <h1>Task 19</h1>
     <script>
         let task19 ="aabbc".split("");
-        let new19 =[];
-        for (const element of task19) {
-            if (!new19.includes(element)){
-                new19.push(element)
-            }
-            
-        }
-
-        document.writeln(new19.join(""));
+        document.writeln([... new Set(task19)].join(""));
     </script>
 
     <h1>Task 20</h1>
@@ -244,12 +234,7 @@
     <h1>Task 26</h1>
     <script>
         let task26 ="Hello World";
-        task26= task26.replaceAll("a","1");
-        task26= task26.replaceAll("e","2");
-        task26= task26.replaceAll("i","3");
-        task26= task26.replaceAll("o","4");
-        task26= task26.replaceAll("u","5");
-        document.writeln(task26);
+        document.writeln(task26.replaceAll("a","1").replaceAll("e","2").replaceAll("i","3").replaceAll("o","4").replaceAll("u","5"));
     </script>
 
     
